@@ -1,9 +1,19 @@
-import React from 'react'
+import React from "react";
+import { useNavigate } from "react-router-dom";
 
 const Dashboard = () => {
+  const navigate = useNavigate();
+  const handleLogOut = () => {
+    localStorage.removeItem("token");
+    navigate("/");
+  };
   return (
-    <div>Dashboard</div>
-  )
-}
+    <div>
+      <button type="button" class="btn btn-danger" onClick={handleLogOut}>
+        log Out
+      </button>
+    </div>
+  );
+};
 
-export default Dashboard
+export default Dashboard;

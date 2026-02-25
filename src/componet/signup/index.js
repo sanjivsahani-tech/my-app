@@ -1,8 +1,23 @@
-import React from "react";
+import React, { useState } from "react";
 import { useNavigate } from "react-router-dom";
 
 const Signup = () => {
-    const navigate = useNavigate()
+  const navigate = useNavigate();
+  const [name, setName] = useState();
+  const [email, setEmail] = useState();
+  const [password, SetPassword] = useState();
+
+  const handleSignup = () => {
+    let signUpData = {
+      Name: name,
+      Email: email,
+      Password: password,
+    };
+    console.log("signupData", signUpData);
+    let localData = JSON.stringify(signUpData);
+    localStorage.setItem("creds", localData);
+    navigate("/");
+  };
   return (
     <div
       style={{
@@ -27,6 +42,7 @@ const Signup = () => {
                 className="form-control"
                 id="exampleFormControlInput1"
                 placeholder="name@example.com"
+                onChange={(e) => setName(e.target.value)}
               />
             </div>
             <div className="mb-3">
@@ -38,6 +54,7 @@ const Signup = () => {
                 className="form-control"
                 id="exampleFormControlInput1"
                 placeholder="name@example.com"
+                onChange={(e) => setEmail(e.target.value)}
               />
             </div>
             <div className="mb-3">
@@ -49,9 +66,14 @@ const Signup = () => {
                 className="form-control"
                 id="exampleFormControlInput1"
                 placeholder="name@example.com"
+                onChange={(e) => SetPassword(e.target.value)}
               />
             </div>
-            <button type="button" class="btn btn-primary">
+            <button
+              type="button"
+              class="btn btn-primary"
+              onClick={handleSignup}
+            >
               Signup
             </button>
             <button
