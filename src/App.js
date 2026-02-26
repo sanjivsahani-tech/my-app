@@ -1,17 +1,14 @@
 import React from "react";
-import Login from "./componet/login";
-import Signup from "./componet/signup";
+import Login from "./pages/login";
+import Signup from "./pages/signup";
 import { Route, Routes } from "react-router-dom";
-import Dashboard from "./componet/dashboard";
+import Dashboard from "./pages/dashboard";
+import Approutes from "./routes/Approutes";
 
 const App = () => {
   return (
     <div>
-      <Routes>
-        <Route path="/" element={<Login />} />
-        <Route path="/signup" element={<Signup />} />
-        <Route path="/dashboard" element={<Dashboard />} />
-      </Routes>
+      <Approutes/>
       {/* <Route path="/dashboard" element {<Dashboard/>}>  </Route>                    */}
     </div>
   );

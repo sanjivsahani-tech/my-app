@@ -9,9 +9,7 @@ const Dashboard = () => {
   };
   return (
     <div>
-      <button type="button" class="btn btn-danger" onClick={handleLogOut}>
-        log Out
-      </button>
+     <h1>Dashboard</h1>
     </div>
   );
 };
