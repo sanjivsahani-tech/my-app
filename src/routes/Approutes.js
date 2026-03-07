@@ -16,6 +16,7 @@ const Approutes = () => {
       <Route path="/signup" element={<Signup />} />
 
       {/*  with auth rouutes  */}
+    
       <Route element={<ProtectedRoutes />}>
         <Route element={<MainLayout />}>
           <Route path="/dashboard" element={<Dashboard />} />

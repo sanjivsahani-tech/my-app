@@ -1,0 +1,28 @@
+/* Full screen layout */
+.layout {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  overflow: hidden;
+}
+
+/* Header */
+header {
+  height: 70px;
+  flex-shrink: 0;
+}
+
+/* Main Content */
+.main-content {
+  flex: 1; /* Remaining space le lega */
+  min-height: 0;
+  padding: 20px;
+  background-color: #f3f4f6;
+  overflow-y: auto;
+}
+
+/* Footer */
+footer {
+  height: 60px;
+  flex-shrink: 0;
+}

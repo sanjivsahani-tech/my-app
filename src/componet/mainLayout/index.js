@@ -1,15 +1,20 @@
-import { Outlet } from "react-router-dom"
+import { Outlet } from "react-router-dom";
 import Header from "../../pages/header";
+import Footer from "../../pages/footer";
+import "./MainLayout.css";
 
+const MainLayout = () => {
+  return (
+    <div className="layout">
+      <Header />
 
+      <div className="main-content">
+        <Outlet />
+      </div>
 
-const MainLayout = ()=>{
-    return (
-        <>
-        <Header/>
-        <Outlet/>
-        </>
-    )
-}
+      <Footer />
+    </div>
+  );
+};
 
-export default  MainLayout;
+export default MainLayout;
